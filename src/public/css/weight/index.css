@@ -1,0 +1,183 @@
+/* ===================================
+体重管理アプリ 管理画面 CSS
+=================================== */
+
+/* 全体背景 */
+.body {
+    background-color: #f2f2f2;
+    /* 薄いグレー */
+    font-family: Arial, sans-serif;
+    color: #333;
+}
+
+/* コンテナ（中央寄せ＋幅固定） */
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #ffffff;
+    /* 白背景 */
+    padding: 20px;
+    border-radius: 6px;
+    margin-bottom: 30px;
+}
+
+.header__title {
+    font-size: 32px;
+    background: linear-gradient(90deg, #ff7bac, #cfa0ff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin: 0;
+}
+
+/* ヘッダーボタン */
+.header__actions {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.form-logout {
+    display: inline-flex;
+    /* ボタンを横並びに */
+    margin: 0;
+    padding: 0;
+}
+
+/* ===================================
+   ボタンデザイン
+=================================== */
+
+/* 共通ボタン */
+.btn {
+    text-decoration: none;
+    padding: 6px 12px;
+    border-radius: 4px;
+    font-size: 14px;
+    border: none;
+    cursor: pointer;
+}
+
+/* 目標体重設定 / ログアウト */
+.btn-goal,
+.btn-logout {
+    background-color: #e8e8e8;
+    /* 超薄いグレー */
+    color: #555;
+    /* 文字は濃いグレー */
+}
+
+.btn-goal:hover,
+.btn-logout:hover {
+    background-color: #dcdcdc;
+}
+
+/* 検索ボタン */
+.btn-search {
+    background-color: #888;
+    /* 普通のグレー */
+    color: #fff;
+}
+
+.btn-search:hover {
+    background-color: #666;
+}
+
+/* データ追加ボタン（グラデーション） */
+.btn-add {
+    background: linear-gradient(135deg, #ff7bac, #cfa0ff);
+    /* ピンク→薄紫 */
+    color: #fff;
+}
+
+.btn-add:hover {
+    opacity: 0.9;
+}
+
+/* ===================================
+   メイン（白背景・角丸・余白）
+=================================== */
+.main {
+    background-color: #ffffff;
+    border-radius: 6px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+/* メイン1の項目 */
+.main-overview {
+    display: flex;
+    gap: 20px;
+}
+
+.main-overview__item {
+    flex: 1;
+    text-align: center;
+    border-right: 1px solid #ddd;
+}
+
+.main-overview__item:last-child {
+    border-right: none;
+}
+
+.label {
+    font-size: 14px;
+    color: #666;
+}
+
+.value {
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 5px;
+}
+
+/* メイン2（ログ一覧） */
+.main-log__header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+/* フォーム検索 */
+.form-search {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.form-search__input {
+    padding: 5px 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+/* テーブル */
+.table-log {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.table-log th,
+.table-log td {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+    text-align: center;
+}
+
+.table-log th {
+    background-color: #f9f9f9;
+}
+
+/* ページネーション */
+.pagination {
+    margin-top: 15px;
+    text-align: center;
+}

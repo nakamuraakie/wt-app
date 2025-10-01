@@ -1,0 +1,78 @@
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(to bottom right, #d8c7ff, #ffc0cb, #ffe4b5);
+    font-family: Arial, sans-serif;
+}
+
+.app {
+    text-align: center;
+}
+
+.register-form {
+    width: 100%;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.register-form__inner {
+    background: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* 見出しスタイル */
+.register-form__title {
+    color: #ff69b4;
+    /* ピンク */
+    font-weight: 300;
+    /* 細文字 */
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.register-form__title-sub {
+    color: #000000;
+    /* 黒 */
+    font-weight: 300;
+    /* 細文字 */
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.register-form__group {
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+.register-form__label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+.register-form__input {
+    width: 100%;
+    max-width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.register-form__btn {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    background: linear-gradient(to right, #d8c7ff, #ffc0cb, #ffe4b5);
+    font-size: 16px;
+    margin-top: 10px;
+}
+
+.register-form__error-message {
+    color: red;
+    font-size: 12px;
+}

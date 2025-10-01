@@ -1,0 +1,162 @@
+/* ===================================
+   目標体重設定ページ CSS
+=================================== */
+
+/* 全体背景 */
+body {
+    background-color: #f2f2f2;
+    /* 薄いグレー */
+    font-family: Arial, sans-serif;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+/* コンテナ的役割はmain */
+.goal-page {
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+/* ヘッダー */
+.site-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #ffffff;
+    /* 白背景 */
+    padding: 20px;
+    border-radius: 6px;
+    margin: 0 auto 30px auto;
+    max-width: 600px;
+}
+
+/* タイトル装飾 */
+.site-header__logo h1 {
+    font-size: 32px;
+    background: linear-gradient(90deg, #ff7bac, #cfa0ff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin: 0;
+}
+
+/* ヘッダーボタン */
+.site-header__actions {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.button-goal,
+.button-logout {
+    padding: 6px 12px;
+    border-radius: 4px;
+    font-size: 14px;
+    border: none;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+/* 目標体重設定ボタン（薄いグレー） */
+.button-goal,
+.button-logout {
+    background-color: #e8e8e8;
+    color: #555;
+}
+
+.button-goal:hover,
+.button-logout:hover {
+    background-color: #dcdcdc;
+}
+
+/* ログアウトフォーム内ボタン */
+.logout-form button {
+    background-color: #e8e8e8;
+    color: #555;
+}
+
+.logout-form button:hover {
+    background-color: #dcdcdc;
+}
+
+/* ===================================
+   メイン（白背景カード風）
+=================================== */
+.goal-page__title {
+    text-align: center;
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.goal-form {
+    background-color: #ffffff;
+    border-radius: 6px;
+    padding: 30px 20px;
+    text-align: center;
+}
+
+/* フォームグループ */
+.goal-form__group {
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.goal-form__label {
+    margin-bottom: 8px;
+    font-size: 16px;
+    color: #666;
+}
+
+.goal-form__input {
+    width: 100px;
+    padding: 8px 10px;
+    font-size: 16px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+    text-align: center;
+}
+
+/* エラーメッセージ */
+.goal-form__error {
+    color: #ff3b6f;
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+/* フォームアクション（ボタン類） */
+.goal-form__actions {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.goal-form__submit {
+    background: linear-gradient(135deg, #ff7bac, #cfa0ff);
+    color: #fff;
+    padding: 8px 20px;
+    border-radius: 4px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.goal-form__submit:hover {
+    opacity: 0.9;
+}
+
+.goal-form__back {
+    background-color: #e8e8e8;
+    color: #555;
+    padding: 8px 20px;
+    border-radius: 4px;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.goal-form__back:hover {
+    background-color: #dcdcdc;
+}

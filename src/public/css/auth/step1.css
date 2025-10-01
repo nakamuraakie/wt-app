@@ -1,0 +1,84 @@
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(to bottom right, #d8c7ff, #ffc0cb, #ffe4b5);
+    font-family: Arial, sans-serif;
+}
+
+main.app {
+    text-align: center;
+}
+
+
+.register-form__title {
+    color: #eca9cb;
+        font-weight: 300;
+    margin-bottom: 10px;
+    font-size: 32px;
+}
+
+.register-form__title-sub {
+    color: #000000;
+        font-weight: 300;
+    margin-bottom: 10px;
+    font-size: 20px;
+}
+
+.register-form__title-subsub {
+    color: #000000;
+        font-weight: 300;
+    margin-bottom: 20px;
+    font-size: 16px;
+}
+
+.register-form__inner {
+    max-width: 500px;
+    background: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.register-form__group {
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+.register-form__label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+.register-form__input {
+    width: 100%;
+    max-width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.register-form__btn {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    background: linear-gradient(to right, #d8c7ff, #ffc0cb, #ffe4b5);
+    font-size: 16px;
+}
+
+.register-form__login-link {
+    margin-top: 15px;
+}
+
+.register-form__login-link a {
+    color: #00bcd4;
+    text-decoration: none;
+}
+
+.register-form__error-message {
+    color: red;
+    font-size: 12px;
+}
